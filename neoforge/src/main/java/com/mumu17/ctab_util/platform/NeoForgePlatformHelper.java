@@ -1,6 +1,6 @@
-package com.example.examplemod.platform;
+package com.mumu17.ctab_util.platform;
 
-import com.example.examplemod.platform.services.IPlatformHelper;
+import com.mumu17.ctab_util.platform.services.IPlatformHelper;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
 
@@ -21,6 +21,6 @@ public class NeoForgePlatformHelper implements IPlatformHelper {
     @Override
     public boolean isDevelopmentEnvironment() {
 
-        return !FMLLoader.isProduction();
+        return !FMLLoader.getCurrent().isProduction();
     }
 }
