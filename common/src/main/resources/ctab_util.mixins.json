@@ -1,13 +1,14 @@
 {
     "required": true,
     "minVersion": "0.8",
-    "package": "com.example.examplemod.mixin",
+    "package": "com.mumu17.ctab_util.mixin",
     "refmap": "${mod_id}.refmap.json",
     "compatibilityLevel": "JAVA_17",
     "mixins": [
     ],
     "client": [
-        "MixinTitleScreen"
+      "MixinMinecraft",
+      "MixinCreativeModelInventoryScreen"
     ],
     "server": [
     ],
@@ -15,3 +16,4 @@
         "defaultRequire": 1
     }
 }
+
