@@ -17,6 +17,9 @@
     "entrypoints": {
         "main": [
             "com.mumu17.ctab_util.CreativeTabUtility"
+        ],
+        "client": [
+            "com.mumu17.ctab_util.ClientCreativeTabUtility"
         ]
     },
     "mixins": [
