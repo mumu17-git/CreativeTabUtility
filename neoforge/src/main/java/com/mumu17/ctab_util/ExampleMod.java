@@ -1,4 +1,4 @@
-package com.example.examplemod;
+package com.mumu17.ctab_util;
 
 
 import net.neoforged.bus.api.IEventBus;

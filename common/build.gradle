@@ -3,6 +3,10 @@ plugins {
     id 'net.neoforged.moddev'
 }
 
+base {
+    archivesName = "CreativeTabUtility-common"
+}
+
 neoForge {
     neoFormVersion = neo_form_version
     // Automatically enable AccessTransformers if the file exists
@@ -52,4 +56,12 @@ sourceSets.configureEach {
             }
         }
     }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.withType(Javadoc).configureEach {
+    options.encoding = 'UTF-8'
 }

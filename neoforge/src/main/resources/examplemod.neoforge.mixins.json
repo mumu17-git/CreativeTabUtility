@@ -5,7 +5,7 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [],
   "client": [
-    "MixinTitleScreen"
+    "com.mumu17.ctab_util.mixin.MixinTitleScreen"
   ],
   "server": [],
   "injectors": {
