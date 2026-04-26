@@ -1,7 +1,7 @@
-package com.example.examplemod.platform;
+package com.mumu17.ctab_util.platform;
 
-import com.example.examplemod.Constants;
-import com.example.examplemod.platform.services.IPlatformHelper;
+import com.mumu17.ctab_util.Constants;
+import com.mumu17.ctab_util.platform.services.IPlatformHelper;
 
 import java.util.ServiceLoader;
 
